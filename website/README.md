@@ -13,11 +13,12 @@ assets/fonts/         Handjet headline font, self-hosted so headlines load witho
 
 ## Put it on GitHub Pages
 
-1. Create a repository on GitHub, for example `pixeltheory-website`.
-2. Upload everything in this folder to the repository root (keep the `assets` folder as it is).
-3. In the repository, open **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, then save.
-4. After a minute the site is live at `https://<your-username>.github.io/pixeltheory-website/`.
-5. For your own domain (for example `pixeltheory.in`), add it under **Settings > Pages > Custom domain** and point your domain's DNS at GitHub Pages.
+The repo deploys this `website/` folder automatically with GitHub Actions (`.github/workflows/pages.yml`).
+
+1. In the repository, open **Settings > Pages**. Under **Build and deployment > Source**, choose **GitHub Actions** (one-time).
+2. Push to `main` (or run the workflow from the **Actions** tab). Each push redeploys.
+3. The site is live at `https://tushar-sinha24.github.io/Pixel-Theory/`.
+4. For your own domain (for example `pixeltheory.in`), add it under **Settings > Pages > Custom domain** and point your domain's DNS at GitHub Pages.
 
 ## Contact form, phone and WhatsApp
 
